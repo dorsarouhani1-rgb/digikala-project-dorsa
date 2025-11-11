@@ -1,0 +1,176 @@
+.wonderful {
+  width: 100%;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.wonderful .wonderful-center {
+  width: 87%;
+  height: 100%;
+  background-color: #e4344e;
+  border-radius: 18px;
+  padding: 15px 15px 15px 0;
+  box-sizing: border-box;
+}
+
+.wonderful .wonderful-center .swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.wonderful .wonderful-center .swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wonderful .wonderful-center .swiper-slide .swiper-slide-item {
+  width: 100%;
+  height: 100%;
+  background-color: #e4344e;
+  color: white;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.wonderful .wonderful-center .swiper-slide .swiper-slide-item .image-1 {
+  width: 88px;
+  height: 88px;
+  display: block;
+  margin: 5px auto;
+}
+
+.wonderful .wonderful-center .swiper-slide .swiper-slide-item .clock {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  flex-direction: row-reverse;
+  column-gap: 5px;
+  margin-top: 15px;
+}
+
+.wonderful .wonderful-center .swiper-slide .swiper-slide-item .clock .hours,
+.wonderful .wonderful-center .swiper-slide .swiper-slide-item .clock .minutes,
+.wonderful .wonderful-center .swiper-slide .swiper-slide-item .clock .seconds {
+  width: 30px;
+  height: 30px;
+  background-color: whitesmoke;
+  color: #444;
+  font-family: Nazanin;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wonderful .wonderful-center .swiper-slide .swiper-slide-item .clock span {
+  color: whitesmoke;
+}
+
+.wonderful .wonderful-center .swiper-slide .swiper-slide-item .image-2 {
+  width: 80px;
+  height: 80px;
+  display: block;
+  margin: 15px auto;
+}
+
+.wonderful .wonderful-center .swiper-slide .swiper-slide-item a {
+  text-decoration: none;
+  font-family: Yekan;
+  font-size: 12px;
+  color: whitesmoke;
+  font-weight: bold;
+}
+
+.wonderful .wonderful-center .swiper-slide .swiper-slide-products {
+  border-radius: 16px;
+  width: 100%;
+  height: 100%;
+  padding-top: 10px;
+  box-sizing: border-box;
+  background-color: white;
+}
+
+.wonderful .wonderful-center .swiper-slide .swiper-slide-products img {
+  width: 132px;
+  height: 132px;
+  display: block;
+  margin: 10px auto;
+  object-fit: cover;
+}
+
+.wonderful .wonderful-center .swiper-slide .swiper-slide-products p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  width: 70%;
+  margin: 0 auto 10px auto;
+  font-family: Yekan;
+  font-size: 11px;
+  font-weight: bold;
+  text-align: right;
+  color: #62666D;
+}
+
+.wonderful .wonderful-center .swiper-slide .swiper-slide-products .discount {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row-reverse;
+  padding: 0 10px;
+}
+
+.wonderful .wonderful-center .swiper-slide .swiper-slide-products .discount h3 {
+  font-family: Yekan;
+  font-size: 15px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+}
+
+.wonderful .wonderful-center .swiper-slide .swiper-slide-products .discount h3 img {
+  width: 16px;
+  height: 16px;
+  margin-right: 2px;
+}
+
+.wonderful .wonderful-center .swiper-slide .swiper-slide-products .discount h4 {
+  font-family: Yekan;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 2px 10px;
+  background-color: #e4344e;
+  color: whitesmoke;
+  border-radius: 16px;
+}
+
+.wonderful .wonderful-center .swiper-slide .swiper-slide-products .real-price {
+  text-decoration: line-through;
+  font-family: Yekan;
+  text-align: left;
+  padding-left: 25px;
+  box-sizing: border-box;
+  font-size: 14px;
+  font-weight: bold;
+  opacity: 0.2;
+}
+
+/* این بخش برای اطمینان از اینکه همه تصاویر swiper-slide پر می‌شوند */
+.wonderful .wonderful-center .swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

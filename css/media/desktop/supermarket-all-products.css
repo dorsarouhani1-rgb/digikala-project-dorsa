@@ -1,0 +1,124 @@
+.supermarket-top-brands {
+  width: 100%;
+  height: 463px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+  .supermarket-top-brands-center {
+    width: 88%;
+    height: 100%;
+    margin-bottom: 30px;
+    margin-top: 50px;
+    border: 1px solid rgb(229, 229, 229);
+    border-radius: 16px;
+    padding: 20px 0;
+    box-sizing: border-box;
+    .supermarket-top-brands-center-header {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      font-weight: bold;
+      font-family: Yekan;
+      gap: 10px;
+      margin-top: 10px;
+      padding-right: 20px;
+      h3 {
+        font-size: 16px;
+        font-family: Yekan;
+        font-weight: bold;
+        margin-bottom: 15px;
+      }
+    }
+    .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      border-left: 1px solid #e8e8e8;
+      height: 90%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      
+      .swiper-slide-supermarket-top-brands-items {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        
+        img {
+          width: 150px;
+          height: 150px;
+          margin-bottom: 20px;
+        }
+        p {
+          display: -webkit-box;
+          -webkit-box-orient: vertical;
+          -webkit-line-clamp: 2;
+          overflow: hidden;
+          width: 70%;
+          margin: 0 auto 10px;
+          font-family: Yekan;
+          font-size: 11px;
+          font-weight: bold;
+          color: #62666d;
+        }
+        .supermarket-discount {
+          width: 100%;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          flex-direction: row-reverse;
+          padding: 0 10px;
+          margin-top: 60px;
+
+          h3 {
+            font-family: Yekan;
+            font-size: 15px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+
+            img {
+              width: 16px;
+              height: 16px;
+              margin-right: 2px;
+            }
+          }
+
+          h4 {
+            font-family: Yekan;
+            font-size: 13px;
+            font-weight: bold;
+            padding: 2px 10px;
+            background-color: #e4344e;
+            color: whitesmoke;
+            border-radius: 16px;
+          }
+        }
+        .supermarket-real-price {
+          text-decoration: line-through;
+          font-family: Yekan;
+          text-align: left;
+          padding-left: 10px;
+          font-size: 14px;
+          font-weight: bold;
+          opacity: 0.3;
+        }
+      }
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}

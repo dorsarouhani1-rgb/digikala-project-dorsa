@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: Yekan;
+  src: url(../fonts/Qs_Iranyekan\ light.ttf);
+}
+@font-face {
+  font-family: Nazanin;
+  src: url(../fonts/B-NAZANIN.TTF);
+}
+html,
+body {
+  font-family: Yekan;
+  direction: rtl;
+   overflow-x: hidden !important;
+}
+.wrapper {
+  width: 100%;
+}
+.swiper-rtl .swiper-button-next,
+.swiper-rtl.swiper-button-next,
+.swiper-button-prev,
+.swiper-button-prev {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgb(148, 148, 148);
+  background-color: white;
+}
+.swiper-rtl .swiper-button-next,
+&.swiper-rtl ~ .swiper-button-next,
+& ~ .swiper-button-prev,
+.swiper-button-prev {
+  svg {
+    width: 40px;
+    height: 20px;
+
+    font-size: 12px;
+    font-weight: bolder;
+    color: #e4344e;
+  }
+  .swiper-button-disabled {
+    opacity: 0 !important;
+  }
+}
+

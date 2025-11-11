@@ -1,0 +1,106 @@
+.supermarket-offer {
+  width: 87%;
+  height: 110px;
+  background-color: #eceeee;
+  margin: 20px auto;
+  padding: 15px 20px;
+  border-radius: 12px;
+
+  .supermarket-offer-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: flex-start;
+    margin-bottom: 15px;
+    padding: 15px;
+    direction: rtl;
+
+    .image-1 {
+      width: 62px;
+    }
+    .image-2 {
+      width: 250px;
+      height: 28px;
+    }
+    .supermarket-offer-discount {
+      display: inline-block;
+      background-color: #029a49;
+      color: whitesmoke;
+      font-family: Yekan;
+      font-size: 14px;
+      font-weight: bold;
+      padding: 3px 10px;
+      box-sizing: border-box;
+      border-radius: 20px;
+    }
+  }
+  .supermarket-offer-left {
+    background-color: #ffffff;
+    display: flex;
+    border-radius: 20px;
+    cursor: pointer;
+    align-items: center;
+    gap: 5px;
+    direction: ltr;
+    
+
+    a {
+      width: 150px;
+      height: 50px;
+      padding-left: 10px;
+      box-sizing: border-box;
+      border-radius: 30px;
+      color: #029a49;
+      background-color: #ffffff;
+      text-decoration: none;
+      font-family: Yekan;
+      align-items: center;
+      display: flex;
+      direction: ltr;
+      column-gap: 10px;
+      font-weight: bold;
+      position: relative;
+      top: -80px;
+    }
+  }
+  .supermarket-offer-items {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    margin: -50px auto;
+    position: relative;
+    top: -80px;
+    right: 660px;
+    
+    .supermarket-offer-item {
+
+
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      
+
+      img {
+        width: 65px;
+        height: 65px;
+        border-radius: 50%;
+        margin: 0 auto;
+      }
+      h3 {
+        background-color: crimson;
+        color: #ffffff;
+        font-family: Yekan;
+        font-size: 12px;
+        width: fit-content;
+        width: 38px;
+        text-align: center;
+        height: 19px;
+        align-items: center;
+        border-radius: 10px;
+        position: relative;
+        top: -20px;
+        right: -5px;
+      }
+    }
+  }
+}
